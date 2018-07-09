@@ -10,9 +10,12 @@ We know that we are starting this Wiki at a crucial juncture in Github's history
 
 For an introduction to GitHub wikis, see [here](https://help.github.com/articles/about-github-wikis/).
 
-Users signed in with GitHub can edit and add pages using a [browser](https://help.github.com/articles/editing-wiki-pages-via-the-online-interface) or [locally](https://help.github.com/articles/adding-and-editing-wiki-pages-locally). To view the wiki locally, ~~scroll to the bottom of the sidebar, and get the link to clone the wiki, (posting here for convenience: https://github.com/cleanappio/wiki.wiki.git), then~~ press CTRL+ALT+T to open a terminal, run `git clone https://github.com/cleanappio/wiki.wiki.git` and then view the files from a file explorer or using `cd wiki.wiki; ls; // Enter a command to open a file from a terminal, e.g. gedit Home.md`
+Users signed in with GitHub can edit and add pages using a [browser](https://help.github.com/articles/editing-wiki-pages-via-the-online-interface) or [locally](https://help.github.com/articles/adding-and-editing-wiki-pages-locally). To view the wiki locally, press CTRL+ALT+T to open a terminal, run `git clone https://github.com/cleanappio/wiki.wiki.git` and then view the files from a file explorer or using `cd wiki.wiki; ls; // Enter a command to open a file from a terminal, e.g. gedit Home.md`
 
 ## Getting started
 
-To get the basic concepts of CleanApp visit [http://cleanapp.io](http://cleanapp.io/). For another introduction targeted for end users but also for developers and others, see [here](https://cleanapp.io/whitepaper.pdf).
+To get the basic concepts of CleanApp visit [http://cleanapp.io](http://cleanapp.io/). 
 
+For developers and others, a good introduction to the overall scope of the project is the [CleanApp whitepaper](https://cleanapp.io/whitepaper.pdf).
+
+If you are interested in being a core developer, find a project that interests you, and start contributing to that (maybe pro-bono initially, until maintainers like you and decide to hire you). 
