@@ -5,3 +5,7 @@ Short answer, through a [CleanApperRating](https://github.com/cleanappio/wiki/wi
 2. Is CleanApp **Centralized, Decentralized, or Hybrid**? 
 
 [All of the above](https://cleanapp.io/cleanappstandard/). 
+
+3. What is "full-spectrum" CleanApp functionality/capability?
+
+[Full-spectrum CleanApp](https://cleanapp.io/cleanappstandard/) refers to ubiquitous input/output functionality, irrespective of where the user may be located (indoors or outdoors, on public or private transit, etc.).
