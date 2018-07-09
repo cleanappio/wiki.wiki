@@ -2,16 +2,6 @@ This is the community-maintained wiki covering development information on differ
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Contents**
-
-- [What is CleanApp, Again?](#WhatisCleanApp)
-- [Contribution guidelines](#contribution-guidelines)
-  - [License and contributor license agreement](#license-and-contributor-license-agreement)
-- [Getting started](#getting-started)
-- [Downloads](#downloads)
-- [Status / Releases / Development timeline / Roadmap](#status--releases--development-timeline--roadmap)
-- [Don't get lost](#dont-get-lost)
-- [A proposal to move the content in this wiki to a Wikipedia-style wiki site](#a-proposal-to-move-the-content-in-this-wiki-to-a-wikipedia-style-wiki-site)
-
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## What is CleanApp, Again?
