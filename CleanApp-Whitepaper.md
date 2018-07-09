@@ -1,47 +1,96 @@
-This is the community-maintained wiki covering development information on different CleanApp peer-to-peer reporting/verification/response platforms envisaged by the CleanApp Foundation, including CleanApp, the generalized DLT for CleanApp reporting and maintenance of the CleanApp Standard, as well as sibling protocols like CleanApp Analytics (data services and analytical reports), and CleanApp DB, a distributed storage platform for CleanApp Reports and CleanApp Report distribution service.
+# Abstract 
 
-## What is CleanApp, Again?
+CleanApp employs a patented (US Pat. No. 9525967) trash/debris/hazard/incident reporting process to allow parties to send reports about trash/hazards and dangerous conditions to a responding party or parties with an interest/obligation with respect to the reported condition/object(s).  The CleanApp process and related processes provide a range of solutions to a very common trash/hazard under-reporting & under-responding problem. Current reporting apps (Litterati, DebrisTracker, SeeClickFix, PlasticPatrol, @WorldCleanupDay, LitterGram, and many others, as well as particular processes in other apps that can be said to fall within this genre, like roadside-hazard reporting in Waze) rely on dedicated app processes that place significant costs on a reporter.  Standalone hazard reporting apps/processes provide part of the solution, but the main benefits are lost if a reporting party is still required to spend more than de minimis amount of time fulfilling the reporting function. We propose a solution to the time-spending problem using an open-source CleanApp reporting standard that can be integrated directly within numerous operating system environments (Android, iOS, Fire, FitbitOS, etc.). By encouraging native OS integration, the standard makes generating CleanApp reports as easy as interacting with a digital assistant (e.g., Siri, Cortana, OKGoogle, Alexa, etc.) or executing a pre-programmed IoT command.  With express user permission, the standard also makes certain reports available to third parties who may have obligations/incentives to respond to the given CleanApp report(s).  False reports, duplicate reports, and dataset integrity against attackers/vandals is controlled by parties that operate various CleanApp processes on decentralized networks.  The CleanApp process itself requires minimal structure.  At an operational global scale, the system envisions billions of active CleanApp users; with each user generating several reports daily, the CleanApp system proposed here is designed to handle billions of CleanApp reports daily.  At such scale, the system operators, reporters & responders each obtain significant material incentives to further optimize the operation of discrete and overall systemic CleanApp processes—moving us forward towards an even more efficient subsequent iteration of CleanApp. 
 
-CleanApp is a ubiquitous incident reporting process for indoor/outdoor/in-car/on-person/mid-transit/etc. applications. 
-* "Alexa, CleanApp the wine stain on my bedroom floor, pls." 
-* Wave an AppleWatch/SamsungGear like a magic wand to generate a CleanApp report, signaling location, object/condition metadata & intent.
-* "Google, CleanApp the litter on the playground." 
-* "Siri, CleanApp the leaves in the trunk of the car." 
-* User-customized CleanApp command on enterprise-grade Upskill.io SmartGlasses.
-* "Cortana, CleanApp the dumpsite by the side of the road." 
-* etc.
+# Introduction 
 
-## CleanApp Development Goal #1
+As a practice, trash/debris/hazard reporting on the Internet is widespread, and continues to proliferate.  There are a number of standalone mobile apps dedicated to helping parties generate & dispatch trash/debris/hazard reports (hereafter, “Report(s)” or “CleanApp Report(s)”). Examples include Litterati, OpenLitterMap.com,  SeeClickFix, PlasticPatrol, WorldCleanupDay, LitterGram, and others (as well as particular processes in other apps that can be said to fall within this genre, like roadside-hazard reporting in Waze).  
 
-Our primary goal here is to crowdsource the [CleanApp Yellowpaper](https://github.com/cleanappio/wiki/wiki/Design-Rationale) with a view towards a CleanApp data-security & Cleanapp data-privacy regime that gives end-users maximum freedom of action. This means that users must have the freedom to define their preferred data-sharing regime with respect to submitting, verifying, accessing and distributing CleanApp Reports.  
+Millions of people also generate CleanApp reports on a daily basis on social media, even if they do not consciously identify their posts as such, or even intend for those reports to be sent to a particular responding party. Further, the widespread adoption of digital assistants and SmartHome/SmartSpeaker/IoT systems has also raised public awareness of the possibilities opened by natural-language voice commands and CleanBot integration.  
 
-To obtain global network effect gains, we must provide the most rigorous data privacy, security, and licensing protections imaginable, on terms that are controlled exclusively by the end-user.
+Most everyone who has ever interacted with a RoboVac knows that it is only a matter of time before we can tell our Roomba (or equivalent) to “CleanApp the kitchen,” or “CleanApp this part of the playground,” or “CleanApp this sidewalk” – and that we already have the hardware, software and economic incentives to make this a reality.  
 
-## CleanApp Development Goal #2
+Trend data and even conservative growth forecasts show a need for a harmonized approach to input, analysis, and output of trash/hazard data. The time for fully open-source global trash/hazard reporting/analytics/response standards has come. What follows are preliminary attempts to conceptualize these standards.
 
-Concurrently with our CleanApp's first development goal, above, we are also actively exploring which DLT platform will give maximum developmental space for Goal #1, and which DLT platform will allow lowest transaction costs at scales of billions of daily CleanApp Reports generated by billions of active global CleanAppers.  
+# Problem
+
+In mid-2018, there is still a wide gap between the capabilities of current app/SmartAssistant offerings  and the daily reporting needs of a large, and growing, global base of users. Our research has identified five main categories of problems with the current state of the art: (1) high time-input costs on Reporters; (2) need to trust a centralized authority; (3) lack of open-source data access; (4) lack of meaningful interoperable global data standards, and hence, global waste/resource analytics; (5) lack of reliable funding mechanisms for continuously scalable growth.  The solutions proposed here solve all five problems, with multiple discrete potential solutions for each problem.   
+
+## Problem 1: High Time-Input Costs on Reporters
+
+The dominant trash/hazard reporting technology in 2018 is still a dedicated app that is run on a smartphone or in some cases, on a tablet.   Mobile trash/hazard reporting apps are usually localized in their functionality, permitting reporting within a bounded geographic area (like a city), though apps like TrashOut/Litterati/Pirika/WorldCleanupDay have global reach.  
+While the standalone-app approach may work well enough for some transactions, such as the use of the SwachhBharatApp in the context of the current SwachhBharat cleanliness campaign in India, it still suffers from the inherent weaknesses of a high time-input model. Relatively frictionless transactions are not really possible, since users who want to generate CleanApp Reports (hereafter, users who generate Reports are referred to as “Reporters”) must, at a minimum, 
+
+(1) know what app to launch; 
+(2) open that dedicated reporting app;
+(3) take time to carry out that app’s input functions.  
+
+The time/opportunity costs of input increase overall transaction costs, limiting the practical likelihood of frequent, casual reporting transactions.  The bottom line: it should be extremely easy for all of us to generate reports like the one below wherever we may be, but there is no frictionless input solution currently available, not to mention a robust decentralized market for this data. CleanApp solves both problems: (1) it makes input much easier, which in turn (2) helps to sustain viable responder markets for obvious needs like the one in the photo below:
+
+## Problem 2: Need to Trust a Centralized Authority 
+
+The current version of OpenLitterMap.com (OLM) is a good illustration of the current problem with centralized authority, in the founder’s own view.  Centralized verification is laborious, data-hosting is expensive, and a single mistake can erase months of user-input data, including imagery data.   A system that requires manual distribution of Littercoin rewards is prone to accountability challenges, mistakes, and overall lack of structural redundancy. 
+
+It is important to re-emphasize that OpenLitterMap.com itself raises these critiques in its inaugural peer-reviewed publication, so this should not be read as disparaging the overall scope of the current OLM embodiment, nor its potential, which is enormous.   Rather, as OLM itself acknowledges, advances in the underlying Ethereum platform may permit a governance and operational structure like a DAO that is more robust, democratic (e.g., more decentralized) and far more automated than at present.  
+
+Like OLM, other industry-leading applications like Litterati, SeeClickFix, World Cleanup Day App,  SwachhBharatApp all have a centralized authority that administers the overall operation of the data gathering, analytics and distribution system. By itself, there is nothing inherently problematic about a data processing approach that uses a centralized authority. The overwhelming majority of our online activity occurs in interactions through centralized servers, including online banking, email, social media and so on.  
+
+In the trash/hazard reporting domain, however, reliance on a centralized authority present unique problems. For instance, in the case of illegal dumping, it is often the case that what is being complained about is a lack of responsiveness by a governmental central authority.  If that governmental central authority has outsourced its civic report/response functions to a private sector IT provider like SeeClickFix, this may create a potential conflict of interest: the private vendor’s chief customer is the municipality that has commissioned its app, therefore, there might be theoretical or pecuniary disincentives to underreport. 
+
+As with the OLM case study above, it must be made expressly clear that the allusion above does not seek to critique SeeClickFix or any of its data solutions for individual cities.  Instead, the analysis is meant to show the theoretical potential for conflicts of interest and/or underreporting.  Furthermore, a vertical report-response chain that takes reports from a broad base of users and processes these reports for eventual responsive action by a city (or its contractor(s)) may not have the most efficient workflow for assuring prompt remedial action. Data and process bottlenecks may reduce functionality, and an attack on the central authority may completely debilitate the CleanApp function, leaving users without a reporting-response platform.      
+
+Next, global litter and other civic complaint reporting processes inevitably run into jurisdictional borders, at micro- and macro-scales.  To provide users with the analytics products they would wish to obtain from a streaming global database of waste data, a centralized service would need to have access to practically all the world’s trash data.  In other words, to be effective, a globally centralized service would need to be the Google of trash/waste/hazards.  With information, it is relatively easy to provide this level of comprehensive coverage (global search results). But to operate a global streaming data intake system for imagery data, comprehensive coverage runs the risk of morphing into a global monopolistic takeover of citizen-civic interactions, and/or a surveillance arm of the state.
+
+A Google of waste, or a Twitter of litter would be very difficult to displace from its dominant market position once a global base of users grows accustomed to the vast utility gains that flow from functional civic report-response operations.           
+
+There are numerous other concerns with a conventional centralized approach to data administration authority, but the above examples are sufficient to illustrate the need to explore alternatives.    
+
+## Problem 3: Lack of Open-Source Data Access
+
+Most trash/hazard reporting processes currently work on what would traditionally be considered a “closed-source” data model.  In consideration of the considerable work by app developers to bring users far better reporting utility than anything else available (in the far more user-friendly form factor of a mobile app), the core agreement with users is that a given CleanApp can aggregate the data in any way it wants, and BigData rights, so to speak, rest with the app that is investing in creating the BigDataset and BigDataAnalytics. 
+
+Based on our research, the overwhelming majority of users may not know or care about the ownership/licensing status of something as seemingly insignificant and immaterial as a photo of trash.  Our polling shows that when presented with this question in the abstract, users are generally far more interested in obtaining outcomes, learning about ways to confirm a responsive action.  However, when the question is asked in slightly different ways, users realize that even though the photos may themselves seem worthless, the metadata enmeshed in those photos can reveal valuable user habits/behaviors/proclivities.  Furthermore, though most users are generally comfortable sharing their data with app developers, users consistently respond with strong concern regarding open-source access to imagery data that is gathered in the confines of one’s home or other personal setting (common/shared spaces in dormitories, workplaces, etc.).  
+
+As between different app developers in the CleanApp space, there is no known publicly-accessible data-sharing regime or data-sharing protocol.  Furthermore, there is no customary or standardized format for CleanApp reports, leading to a dizzying maze of data points and historical report data.  
+
+Notwithstanding the observation above regarding an express commitment to open-source data access, many trash/hazard reporting apps have taken various unilateral steps to make data available to researchers, fellow trash reporting developers, and even share post-processed data visualizations (usually icons displayed upon a map).  
+
+Thus far, to our knowledge, only two organizations have expressly committed to making their data freely available for research purposes: OpenLitterMap.com (OLM) and WorldCleanupDay.com (WCD).  But there are significant differences between the approach of these two organizations.  OLM’s fully open-source data regime includes what OLM describes as 2-stage verification by OLM personnel, similar to the authenticity verification steps claimed to be undertaken by organizations like Wikileaks.  By contrast, WCD’s World Waste Platform  includes significant original content gathered through the World Cleanup Day App, but also a significant amount of data that is aggregated from other litter reporting services. 
+
+The key takeaway regarding open-source data access is that even the most strident open-source commitments—like those made by OLM and WCD—do not represent immediate/streaming access to something like “raw” user-generated reports.  Furthermore, the open-source databases, while technically accessible, are not very user-friendly from the standpoint of a digital native user.  What a user sees on an OLM/WCD map is not visually that different from what a user sees on a Litterati map.  In fact, from the standpoint of a casual/non-research user who may want to browse the litter incident reports in her or his community, “closed source” databases like Litterati actually offer a much smoother UI.  To close, irrespective of what platform is used, the user experiences the trash maps as more or less static representations (report icons superimposed on a map).  
+
+For current purposes, these data practices and visualizations might seem sufficient. But digital natives are demanding access to increasingly more accurate real-time data feeds.  The only way to satisfy this demand now is to imagine a data aggregator like WCD that is able to obtain data-sharing commitments from every other global trash-tracking app development team.     
+
+At present, however, we observe apparent ambivalence among the trash/hazard reporting community to anything resembling streaming data-sharing or functional data interoperability: “good in principle, but still premature.”  That is a problem.  
+
+The apparent lack of momentum to resolve the open-source v. closed-source divide adds to fragmentation within the litter/hazard reporting community.  Until it resolves this issue, TrashTech will continue to underserve a global community of eager users who crave a robust and secure civic reporting platform.   When communities are underserved, litter goes under-reported.       
+
+## 2.4	Problem 4: Lack of Functional Interoperability 
+
+Next, lack of functional interoperability in trash/hazard reporting heightens the likelihood of the emergence of proprietary “silo-ed” approaches to trash/hazard report-response functions. Here’s what that problem looks like in a few years:
+
+Person A: “Siri, CleanApp the trash in the front yard, ask Vesta to do it.”
+Siri: “I’m sorry Person A, but Vesta refuses to obey my commands.” 
+Vesta (in a whispering voice): “You got that right, Siri!” 
+
+The last line is playful, but the rest of the future dialogue is entirely conceivable in light of observed interoperability challenges today. Lack of functional interoperability means a lower chance that the trash in the front yard will be picked up, leading to more trash in the environment.  Furthermore, first impressions correlate directly with likelihood of repeat, and/or frequent, app use. Unfavorable initial cross-platform interactions (even if the problem stems from something like tech congestion) will result in less CleanApp activity overall. 
+
+Further, the lack of a standardized approach to reporting means there is little to no interoperability between these various apps and/or their respective datasets and/or any harmonized response process(es).  
+
+Therefore, though a proprietary “silo-ed” approach to litter reporting may seem appealing at first, lack of open source data access requires users to place trust in the integrity of the reporting platform.  This can lead to the emergence of closed-source monopolies,  
+
+## 2.5	Problem 5: Lack of Stable Funding Mechanisms Inhibits Scaling
+
+One of the biggest problems to the successful implementation of CleanApp has been the classic chicken-egg dilemma. We know that once the platform is operating at a scale of ~100-500K active monthly users, it begins to generate enough revenue from access to its streaming report data to become self-sustainable and sustainably profitable.  Please note that this includes micro-monetized rewards to individual users who submit CleanApp Reports.  However, achieving those user rates is difficult without an initial expenditure of capital necessary to sustain a tech development, marketing, and user adoption.  
+
+There are several solutions to this chicken-egg problem.  
+
+(a)	The first is to greatly reduce the time-cost of doing CleanApp Reporting activity by partnering with or nudging an existing BigTech player such as Google.  For the past year, we have been doing precisely this, with a petition that asks Google to activate CleanApp reporting directly in Android (without the need for a separate app infrastructure). 
+
+(b)	Another approach is to leverage DLT advances to create an intrinsically scalable data architecture for (1) accepting CleanApp Reports, (2) making those reports available for verification and/or optimization, and (3) opening acquisition channels for various CleanAppAnalytics products, including access to individual reports.  
+
+CleanApp is currently pursuing both of the above scaling strategies, among others.  
 
 
 
-## GitCleanApp@MSFT
 
-We know that we are starting this Wiki at a crucial juncture in Github's history (as it migrates to MSFT).  We hope that migration to MSFT doesn't mean migration of developers away from Git.  If anything, we hope this moves allows the developer community to grow even larger and faster.  If we need to migrate to a MediaWiki (as contemplated by Ethereum Wiki), we will let everyone know, but for now, we hope that this can serve as the development home. 
-
-## Contribution guidelines
-
-### Introduction
-
-For an introduction to GitHub wikis, see [here](https://help.github.com/articles/about-github-wikis/).
-
-Users signed in with GitHub can edit and add pages using a [browser](https://help.github.com/articles/editing-wiki-pages-via-the-online-interface) or [locally](https://help.github.com/articles/adding-and-editing-wiki-pages-locally). To view the wiki locally, press CTRL+ALT+T to open a terminal, run `git clone https://github.com/cleanappio/wiki.wiki.git` and then view the files from a file explorer or using `cd wiki.wiki; ls; // Enter a command to open a file from a terminal, e.g. gedit Home.md`
-
-## Getting started
-
-To get the basic concepts of CleanApp visit [http://cleanapp.io](http://cleanapp.io/). 
-
-For developers and others, a good introduction to the overall scope of the project is the [CleanApp whitepaper](https://cleanapp.io/whitepaper.pdf).
-
-If you are interested in being a core developer, find a project that interests you, and start contributing to that (maybe pro-bono initially, until maintainers like you and decide to hire you). 
-
-### Translating
-The title of the page should start with [Language]: title, e.g. "[German] White Paper" or "[中文] 以太坊Wiki目录". Then add a Table of Contents (ToC) page linking for the language, linking to all pages of that language, and add a link to it in the [footer](https://github.com/ethereum/wiki/wiki/_Footer/_edit). 
