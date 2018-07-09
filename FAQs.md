@@ -6,11 +6,11 @@ Short answer, through a [CleanApperRating](https://github.com/cleanappio/wiki/wi
 
 [All of the above](https://cleanapp.io/cleanappstandard/). 
 
-3. What is **"full-spectrum" CleanApp** functionality/capability?
+**3. What is "full-spectrum" CleanApp functionality/capability?**
 
 [Full-spectrum CleanApp](https://cleanapp.io/cleanappstandard/) refers to ubiquitous input/output functionality, irrespective of where the user may be located (indoors or outdoors, on public or private transit, etc.).
 
-4. What is the expected and/or optimal UE/UI? 
+**4. What is the expected and/or optimal UE/UI? **
 
 The basic premise of CleanApp is that the easier it is to do CleanApp Reporting, [the more people will do so](https://cleanapp.io/cleanappstandard/). 
 
