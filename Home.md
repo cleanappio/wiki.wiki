@@ -35,17 +35,19 @@ Concurrently with our CleanApp's first development goal, above, we are also acti
 
 ## CleanApp Development Goal #3
 
-Our third near-term development goal is building a community that will [partner with us](https://cleanapp.io/partnership/) to develop the world's first decentralized incident report-analytics-response markets.  We are so confident in the coherence, integrity, viability, and inevitability of global CleanApp tech that we are putting our reputations and IP portfolio on the line.  
+Our **third near-term development goal is building a community** that will [partner with us](https://cleanapp.io/partnership/) to develop the world's first decentralized incident report-analytics-response markets.  We are so confident in the coherence, integrity, viability, and inevitability of global CleanApp tech that we are putting our reputations and IP portfolio on the line.  
 
 ## How Much Will Core Devs Be Paid?
 
 Our principal compensation vehicle at this stage is a diminishing share, milestone-vested, patent-rights transfer scheme. CleanApp Foundation retains 51% of its core U.S. utility patent, and core developers will acquire transferable patent rights (with some limitations concerning improvement grant-back, sub-licensing rights, etc.).  
-
-The basic idea is that the first external developer to join acquires share X of the remaining 49%. A percentage of X vests immediately upon completion of a first milestone, and continues to milestone-vest, serving as an incentive for assuring continued reasonable best efforts.  The second external core developer acquires share Y, which is necessarily smaller (but not significantly smaller) than X, because the first developer bears higher risk. The second developer's share has the same vesting scheme as the first developer, and the second developer's bundle of rights may in fact ultimately be larger than the first developer's, but only if the second developer reaches milestones that the first developer could not. Collaboration to pool resources and split developer bounties is welcomed. The third developer ... 
+> The basic idea is that the first external developer to join acquires share X of the remaining 49%. A percentage of X vests immediately upon completion of a first milestone, and continues to milestone-vest, serving as an incentive for assuring continued reasonable best efforts.  
+The second external core developer acquires share Y, which is necessarily smaller (but not significantly smaller) than X, because the first developer bears higher risk. The second developer's share has the same vesting scheme as the first developer, and the second developer's bundle of rights may in fact ultimately be larger than the first developer's, but only if the second developer reaches milestones that the first developer could not. Collaboration to pool resources and split developer bounties is welcomed. The third developer ... 
 
 ## How Much Are The Patent Rights Worth?
 
-Patent rights are the OG cryptocurrency. They are notoriously difficult to value and assess because of the novelty requirements of patentability.  A patented technology is by definition new, so it likely lacks a supporting or comparative market.  In the context of CleanApp, our core patent can be worth a handsome cloud of Ether if WE (meaning us, which includes YOU) succeed in launching a secure and operational CleanApp marketplace.  From our first global release, we will be able to start monetizing the numerous market planes enabled by CleanApp.  Your patent rights will naturally give you more potential market gains.   
+Patent rights are the OG cryptocurrency. They are notoriously difficult to value and assess because of the novelty requirements of patentability.  A patented technology is by definition new, so it likely lacks a supporting or comparative market.  
+
+> In the context of CleanApp, our core patent can be worth a handsome cloud of Ether if WE (meaning us, which includes YOU) succeed in launching a secure and operational CleanApp marketplace.  From our first global release, we will be able to start monetizing the numerous market planes enabled by CleanApp.  Your patent rights will naturally give you more potential market gains.   
 
 For CleanApp Foundation, our patent rights mean nothing if the world continues getting dirtier and more dangerous. By contrast, our patent rights reach peak value (+ pay peak residuals) when everyone reading this at _today's stage of CleanApp's development_ realizes that that they will be better off lending their expertise to our project--not only in acquired patent rights but also because of the far-ranging utility offered by CleanApp. 
 
@@ -53,7 +55,8 @@ For CleanApp Foundation, our patent rights mean nothing if the world continues g
 
 We realize that many coders are motivated by the challenge of pulling off the impossible, as much as by the promise of reward. Sometimes, the challenge is the reward.  We welcome keyboard crushers who come to CleanApp for different aims. We're not your boss, and we don't ever want that power vertical.    
 
-Hardcore coders examining CleanApp from a coding standpoint should realize that CleanApp is a very laborious task, but much of that intellectual labor is comprised of integration of existing off-the-shelf solutions. The key conceptual, intellectual, and reputational reward for helping us launch CleanApp is that CleanApp's success relies on solving the biggest conundrum at the center of mainstream & alt-networking: the ["trustless paradox."](https://medium.com/lab10-collective/the-trustless-fallacy-e9b75e403cd1).  
+Hardcore coders examining CleanApp from a coding standpoint should realize that CleanApp is a very laborious task, but much of that intellectual labor is comprised of integration of existing off-the-shelf solutions. 
+> The key conceptual, intellectual, and reputational reward for helping us launch CleanApp is that CleanApp's success relies on solving the biggest conundrum at the center of mainstream & alt-networking: the ["trustless paradox."](https://medium.com/lab10-collective/the-trustless-fallacy-e9b75e403cd1).  
 
 An operational CleanApp requires levels of data security that are so robust that YOU would feel comfortable telling your AmazonVesta robot to "CleanApp the blood in the kitchen," followed by telling Siri to "CleanApp the buried barbeque" you found at the beach, and so on.  Delivering functional network and data-security guarantees for this level of individual comfort with a global data-sharing network is one of the biggest prizes in contemporary networking. Period.  Delivering a service that offers this much functionality, interoperability, and utility will be tantamount to reclaiming user sovereignty and autonomy in cyberspace.      
 
