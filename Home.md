@@ -43,7 +43,7 @@ For CleanApp Foundation, our patent rights mean nothing if the world continues g
 
 ## I Don't Code for Coin, I Code For Fame
 
-We realize that many coders are motivated by the challenge of pulling off the impossible, as much as by the promise of reward. Sometimes, the challenge is the reward.  We welcome keyboard crushers who come to CleanApp for different aims.   
+We realize that many coders are motivated by the challenge of pulling off the impossible, as much as by the promise of reward. Sometimes, the challenge is the reward.  We welcome keyboard crushers who come to CleanApp for different aims. We're not your boss, and we don't ever want that power vertical.    
 
 Hardcore coders examining CleanApp from a coding standpoint should realize that CleanApp is a very laborious task, but much of that intellectual labor is comprised of integration of existing off-the-shelf solutions. The key conceptual, intellectual, and reputational reward for helping us launch CleanApp is that CleanApp's success relies on solving the biggest conundrum at the center of mainstream & alt-networking: the ["trustless paradox."](https://medium.com/lab10-collective/the-trustless-fallacy-e9b75e403cd1).  
 
@@ -53,9 +53,11 @@ An operational CleanApp requires levels of data security that are so robust that
 
 In light of the above, CleanApp comes with built-in [quantifiable measures of success & failure](  https://medium.com/@cleanapp/cryptos-killer-app-is-litter-ally-under-our-feet-3-of-5-3e895e7977fd)
 
-If it’s 2021, you’re Paris-based, and you can ask Satoshi (or whatever you call your digital assistant) to zoom into Tiananmen Square to check how many CleanApp Reports were submitted today, to check how dirty it is, to see if anyone’s responded to the loose paver stone you complained about on your last trip to Beijing, then you’re benefiting from “flexibly constituted, predictable, secure, semi-permeable jurisdictional bounds.” CleanApp is a success.
+### CleanApp Success
+If it’s 2021, you’re Paris-based, and you can ask Satoshi (or whatever you call your digital assistant) to zoom into Tiananmen Square to check how many CleanApp Reports were submitted today, to check how dirty it is, to see if anyone’s responded to the loose paver stone you complained about on your last trip to Beijing, then you’re benefiting from “flexibly constituted, predictable, secure, semi-permeable jurisdictional bounds.” At that point, CleanApp is a success because we have given utility to CleanAppers & trash data to researchers. In this future, we're making the world cleaner, one CleanApp Report at a time.
 
-By contrast, if it’s 2021, you’re D.C.-based, and you’re trying to see “litter incident rates” and “responsiveness rates” at Moscow’s Red Square, but you’re firewalled because the Kremlin sees geo-blockchain applications as a threat to national security, national sovereignty, and core “national interests,” then we will have failed. At CleanApp we’ll look back to the 2010s knowing we did everything we could to anticipate and prevent this. Did you?
+### CleanApp Failure
+By contrast, if it’s 2021, you’re D.C.-based, and you’re trying to see “litter incident rates” and “responsiveness rates” at Moscow’s Red Square, but you’re firewalled because the Kremlin sees geo-blockchain applications as a threat to national security, national sovereignty, and core “national interests,” then we will have failed. At CleanApp we’ll look back to the 2010s knowing we did everything we could to anticipate and prevent this. Did you? 
 
 ## GitCleanApp@MSFT
 
