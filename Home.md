@@ -3,7 +3,7 @@ This is the community-maintained wiki covering development information on differ
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Contents**
 
-- [Issues](#issues)
+- [What is CleanApp, Again?](#What is CleanApp, Again?)
 - [Contribution guidelines](#contribution-guidelines)
   - [License and contributor license agreement](#license-and-contributor-license-agreement)
 - [Getting started](#getting-started)
