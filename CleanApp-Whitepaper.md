@@ -2,6 +2,20 @@
 
 CleanApp employs a patented (US Pat. No. 9525967) trash/debris/hazard/incident reporting process to allow parties to send reports about trash/hazards and dangerous conditions to a responding party or parties with an interest/obligation with respect to the reported condition/object(s).  The CleanApp process and related processes provide a range of solutions to a very common trash/hazard under-reporting & under-responding problem. Current reporting apps (Litterati, DebrisTracker, SeeClickFix, PlasticPatrol, @WorldCleanupDay, LitterGram, and many others, as well as particular processes in other apps that can be said to fall within this genre, like roadside-hazard reporting in Waze) rely on dedicated app processes that place significant costs on a reporter.  Standalone hazard reporting apps/processes provide part of the solution, but the main benefits are lost if a reporting party is still required to spend more than de minimis amount of time fulfilling the reporting function. We propose a solution to the time-spending problem using an open-source CleanApp reporting standard that can be integrated directly within numerous operating system environments (Android, iOS, Fire, FitbitOS, etc.). By encouraging native OS integration, the standard makes generating CleanApp reports as easy as interacting with a digital assistant (e.g., Siri, Cortana, OKGoogle, Alexa, etc.) or executing a pre-programmed IoT command.  With express user permission, the standard also makes certain reports available to third parties who may have obligations/incentives to respond to the given CleanApp report(s).  False reports, duplicate reports, and dataset integrity against attackers/vandals is controlled by parties that operate various CleanApp processes on decentralized networks.  The CleanApp process itself requires minimal structure.  At an operational global scale, the system envisions billions of active CleanApp users; with each user generating several reports daily, the CleanApp system proposed here is designed to handle billions of CleanApp reports daily.  At such scale, the system operators, reporters & responders each obtain significant material incentives to further optimize the operation of discrete and overall systemic CleanApp processes—moving us forward towards an even more efficient subsequent iteration of CleanApp. 
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Contents**
+
+- [Issues](#issues)
+- [Contribution guidelines](#contribution-guidelines)
+  - [License and contributor license agreement](#license-and-contributor-license-agreement)
+- [Getting started](#getting-started)
+- [Downloads](#downloads)
+- [Status / Releases / Development timeline / Roadmap](#status--releases--development-timeline--roadmap)
+- [Don't get lost](#dont-get-lost)
+- [A proposal to move the content in this wiki to a Wikipedia-style wiki site](#a-proposal-to-move-the-content-in-this-wiki-to-a-wikipedia-style-wiki-site)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # Introduction 
 
