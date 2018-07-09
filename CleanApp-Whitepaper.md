@@ -65,7 +65,7 @@ At present, however, we observe apparent ambivalence among the trash/hazard repo
 
 The apparent lack of momentum to resolve the open-source v. closed-source divide adds to fragmentation within the litter/hazard reporting community.  Until it resolves this issue, TrashTech will continue to underserve a global community of eager users who crave a robust and secure civic reporting platform.   When communities are underserved, litter goes under-reported.       
 
-## 2.4	Problem 4: Lack of Functional Interoperability 
+## Problem 4: Lack of Functional Interoperability 
 
 Next, lack of functional interoperability in trash/hazard reporting heightens the likelihood of the emergence of proprietary “silo-ed” approaches to trash/hazard report-response functions. Here’s what that problem looks like in a few years:
 
@@ -79,9 +79,11 @@ Further, the lack of a standardized approach to reporting means there is little 
 
 Therefore, though a proprietary “silo-ed” approach to litter reporting may seem appealing at first, lack of open source data access requires users to place trust in the integrity of the reporting platform.  This can lead to the emergence of closed-source monopolies,  
 
-## 2.5	Problem 5: Lack of Stable Funding Mechanisms Inhibits Scaling
+## Problem 5: Lack of Stable Funding Mechanisms Inhibits Scaling
 
-One of the biggest problems to the successful implementation of CleanApp has been the classic chicken-egg dilemma. We know that once the platform is operating at a scale of ~100-500K active monthly users, it begins to generate enough revenue from access to its streaming report data to become self-sustainable and sustainably profitable.  Please note that this includes micro-monetized rewards to individual users who submit CleanApp Reports.  However, achieving those user rates is difficult without an initial expenditure of capital necessary to sustain a tech development, marketing, and user adoption.  
+One of the biggest problems to the successful implementation of CleanApp has been the classic chicken-egg dilemma. We know that once the platform is operating at a scale of ~100-500K active monthly users, it begins to generate enough revenue from access to its streaming report data to become self-sustainable and sustainably profitable.  Please note that this includes micro-monetized rewards to individual users who submit CleanApp Reports.  However, achieving those user rates is difficult without an initial expenditure of capital necessary to sustain a tech development, marketing, and user adoption.
+
+# Proposed Solution  
 
 There are several solutions to this chicken-egg problem.  
 
@@ -90,6 +92,44 @@ There are several solutions to this chicken-egg problem.
 (b)	Another approach is to leverage DLT advances to create an intrinsically scalable data architecture for (1) accepting CleanApp Reports, (2) making those reports available for verification and/or optimization, and (3) opening acquisition channels for various CleanAppAnalytics products, including access to individual reports.  
 
 CleanApp is currently pursuing both of the above scaling strategies, among others.  
+
+What is needed is a system based on a simple but robust open-source CleanApp standards and data-sharing/data-analytics processes that can run autonomously as markets for CleanApp reporting & CleanApp responder activities. Open standards will permit Reporters to submit Reports across a broad-range of input devices, from digital assistants operating on mobile phones or SmartWatches, to SmartGlasses, to GoPro cameras, drones, and in-home SmartSpeaker-type assistants (AmazonEcho/GoogleHome/AppleHomePod/etc.).  
+
+A single reporting standard also accommodates a large and growing number of trash & hazard reporting apps.  Harmonizing underlying data standards, practices and processes facilitates the development of plural approaches to the input-time problem by multiple developers, operating on different incentive models.  
+
+## Open Reporting Standards Lead to Much Higher Utility 
+
+Open data standards and harmonized input processes permit Reporters to submit Reports irrespective of where they may be located—at home, on others’ private property, in public parks, in any city, in any country—without having to identify, download, and utilize a dedicated cleanup/reporting app for that particular area.  The logic is basic:
+
+The easier it is to submit Reports, the more likely Reporters are to submit them.  
+
+Open CleanApp reporting standards heighten the likelihood of accelerated reporting activity because individuals would be able to use familiar reporting/micro-blogging services to perform CleanApp Reporting/Responding functions (using services such as Twitter for the data-hosting/data-security backend). 
+
+## Open CleanApp Standards Create Entirely New Markets 
+
+An open-source CleanApp Report standard also permits a data structure wherein any two willing parties can transact directly with each other without the need for a trusted third party, raising the development possibilities for a wide range of different CleanApp responder processes.  
+
+“A” has scrap metal in the form of a rusty tractor and a few metal wheels laying around as “trash” in their field.  “B” is a metal scrapper.  Whatever device A uploads a CleanApp Report on for their “trash,” if B can easily access it, it raises the probability of an A-B transaction to reuse/repurpose that scrap metal.  If the A-B transaction is successful & frictionless, it raises the likelihood of future A-B, A-C, B-D, E-F transactions, which is a net positive outcome because it facilitates recycling/reusing of scarce material resources.   
+
+## Trustless-ish Reporter-CleanApp-Responder Transactions Are Possible 
+
+Like Ethereum or other distributed data structures, an electronic CleanApp reporting system based on distributed cryptographic proof instead of centralized verification/trust gives Reporters what they need—a system to submit reports securely, with robust opt-in non-attribution/anonymity protections and a range of data protections that are unavailable in current hazard reporting environments.  
+
+Moving from a purely centralized paradigm to a more decentralized paradigm, it becomes necessary to consider the possibility of a most decentralized DLT embodiment for CleanApp, operating numerous global and hyper-local data markets simultaneously.  
+
+CleanApp is currently researching which current Blockchain development platforms offer the optimal (resource-constrained) environment for deploying its vision of dynamic global data markets for trash/hazard/incident reporting.  The leading candidates currently are Ethereum & IOTA, but we are additionally researching other development platforms. 
+
+Whichever platform CleanApp chooses for its in-house CleanApp development purposes, it must also be clear that we encourage the simultaneous development of other CleanApp processes and markets.
+
+Everyone is better off when we have multiple I/O channels for trash/hazard/incident data and maximum number of potential transactional permutations between Reporters & Responders. 
+
+## Market Coordination & Convergence  
+
+It should also be clear that multiple market planes instantly create the need for harmonization.  Market efficiency and liquidity is maximized when everyone can access one another’s API (or API-equivalent) to bargain over access to location data for a given “dumpsite” – something that in rational CleanApp parlance is not a “dumpsite” at all, but a cache of valuable recyclable resources.  
+
+A walk-though observation regarding an illustrative operation of CleanApp markets  re-emphasizes the need for a shared open-source standard to create the conditions for maximum functional interoperability. 
+ 
+Further, an open-source standard that incentivizes updating/upgradability with respect to matters like data storage & data security protocols permits evolution of the standard commensurate with general tech improvements in respective spheres.  This has the potential of creating entirely new peer-economy cleanup processes and business models.  
 
 
 
