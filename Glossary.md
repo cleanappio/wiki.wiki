@@ -32,6 +32,8 @@ For example, if a CleanApp-er is sending reports about spilled coffee every othe
 
 **CleanApp-er** or **CleanApper**: an individual doing CleanApp reporting and/or responding activity.
 
+**CleanApperRating**: an user's peer-reviewed accuracy, effectiveness, contribution score. 
+
 **CleanApping**: act(s) of performing CleanApp Reporting or CleanApp Responding functions.
 
 **CleanAppMap**: a dynamic real-time mapping engine that provides access to CleanApp Reports made public by CleanApp Reporters (individually or via default public-sharing opt-ins), and/or CleanApp Report metadata (especially in situations where CleanApp Reporters desire anonymity/non-attribution), and, additionally, makes certain data streams available to third party responders, researchers, and other interested parties.  
