@@ -19,3 +19,6 @@ To get the basic concepts of CleanApp visit [http://cleanapp.io](http://cleanapp
 For developers and others, a good introduction to the overall scope of the project is the [CleanApp whitepaper](https://cleanapp.io/whitepaper.pdf).
 
 If you are interested in being a core developer, find a project that interests you, and start contributing to that (maybe pro-bono initially, until maintainers like you and decide to hire you). 
+
+### Translating
+The title of the page should start with [Language]: title, e.g. "[German] White Paper" or "[中文] 以太坊Wiki目录". Then add a Table of Contents (ToC) page linking for the language, linking to all pages of that language, and add a link to it in the [footer](https://github.com/ethereum/wiki/wiki/_Footer/_edit). 
