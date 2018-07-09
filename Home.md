@@ -1,5 +1,5 @@
 This is the community-maintained wiki covering development information on different CleanApp peer-to-peer reporting/verification/response platforms envisaged by the CleanApp Foundation, including CleanApp, the generalized DLT for CleanApp reporting and maintenance of the CleanApp Standard, as well as sibling protocols like CleanApp Analytics (data services and analytical reports), and CleanApp DB, a distributed storage platform for CleanApp Reports and CleanApp Report distribution service.
-
+**Contents**
 ## What is CleanApp, Again?
 
 CleanApp is a ubiquitous incident reporting process for indoor/outdoor/in-car/on-person/mid-transit/etc. applications. 
