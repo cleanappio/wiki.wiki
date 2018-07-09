@@ -35,14 +35,31 @@ Our principal compensation vehicle at this stage is a diminishing share, milesto
 
 The basic idea is that the first external developer to join acquires share X of the remaining 49%. A percentage of X vests immediately upon completion of a first milestone, and continues to milestone-vest, serving as an incentive for assuring continued reasonable best efforts.  The second external core developer acquires share Y, which is necessarily smaller (but not significantly smaller) than X, because the first developer bears higher risk. The second developer's share has the same vesting scheme as the first developer, and the second developer's bundle of rights may in fact ultimately be larger than the first developer's, but only if the second developer reaches milestones that the first developer could not. Collaboration to pool resources and split developer bounties is welcomed. The third developer ... 
 
+## How Much Are The Patent Rights Worth?
 
-Our patent rights mean nothing if the world continues getting dirtier and more dangerous. By contrast, our patent rights reach peak value (+ pay peak residuals) when everyone reading this at _today's stage of CleanApp's development_ realizes that that they will be better off lending their expertise to our project--not only in acquired patent rights but also because of the far-ranging utility offered by CleanApp. 
+Patent rights are the OG cryptocurrency. They are notoriously difficult to value and assess because of the novelty requirements of patentability.  A patented technology is by definition new, so it likely lacks a supporting or comparative market.  In the context of CleanApp, our core patent can be worth a handsome cloud of Ether if WE (meaning us, which includes YOU) succeed in launching a secure and operational CleanApp marketplace.  From our first global release, we will be able to start monetizing the numerous market planes enabled by CleanApp.  Your patent rights will naturally give you more potential market gains.   
 
-Hardcore coders examining CleanApp from a coding standpoint should realize that CleanApp is a very laborious task, but much of that intellectual labor is comprised of integration of existing off-the-shelf solutions. The key conceptual,  
+For CleanApp Foundation, our patent rights mean nothing if the world continues getting dirtier and more dangerous. By contrast, our patent rights reach peak value (+ pay peak residuals) when everyone reading this at _today's stage of CleanApp's development_ realizes that that they will be better off lending their expertise to our project--not only in acquired patent rights but also because of the far-ranging utility offered by CleanApp. 
+
+## I Don't Code for Coin, I Code For Fame
+
+We realize that many coders are motivated by the challenge of pulling off the impossible, as much as by the promise of reward. Sometimes, the challenge is the reward.  We welcome keyboard crushers who come to CleanApp for different aims.   
+
+Hardcore coders examining CleanApp from a coding standpoint should realize that CleanApp is a very laborious task, but much of that intellectual labor is comprised of integration of existing off-the-shelf solutions. The key conceptual, intellectual, and reputational reward for helping us launch CleanApp is that CleanApp's success relies on solving the biggest conundrum at the center of mainstream & alt-networking: the ["trustless paradox."](https://medium.com/lab10-collective/the-trustless-fallacy-e9b75e403cd1).  
+
+An operational CleanApp requires levels of data security that are so robust that YOU would feel comfortable telling your AmazonVesta robot to "CleanApp the blood in the kitchen," followed by telling Siri to "CleanApp the buried barbeque" you found at the beach, and so on.  Delivering functional network and data-security guarantees for this level of individual comfort with a global data-sharing network is one of the biggest prizes in contemporary networking. Period.  Delivering a service that offers this much functionality, interoperability, and utility will be tantamount to reclaiming user sovereignty and autonomy in cyberspace.      
+
+## Measures of Success/Failure
+
+In light of the above, CleanApp comes with built-in [quantifiable measures of success & failure](  https://medium.com/@cleanapp/cryptos-killer-app-is-litter-ally-under-our-feet-3-of-5-3e895e7977fd)
+
+If it’s 2021, you’re Paris-based, and you can ask Satoshi (or whatever you call your digital assistant) to zoom into Tiananmen Square to check how many CleanApp Reports were submitted today, to check how dirty it is, to see if anyone’s responded to the loose paver stone you complained about on your last trip to Beijing, then you’re benefiting from “flexibly constituted, predictable, secure, semi-permeable jurisdictional bounds.” CleanApp is a success.
+
+By contrast, if it’s 2021, you’re D.C.-based, and you’re trying to see “litter incident rates” and “responsiveness rates” at Moscow’s Red Square, but you’re firewalled because the Kremlin sees geo-blockchain applications as a threat to national security, national sovereignty, and core “national interests,” then we will have failed. At CleanApp we’ll look back to the 2010s knowing we did everything we could to anticipate and prevent this. Did you?
 
 ## GitCleanApp@MSFT
 
-We know that we are starting this Wiki at a crucial juncture in Github's history (as it migrates to MSFT).  We hope that migration to MSFT doesn't mean migration of developers away from Git.  If anything, we hope this moves allows the developer community to grow even larger and faster.  If we need to migrate to a MediaWiki (as contemplated by Ethereum Wiki), we will let everyone know, but for now, we hope that this can serve as the development home. 
+We know that we are starting this Wiki at a crucial juncture in Github's history (as it migrates to MSFT).  We hope that migration to MSFT doesn't mean migration of developers away from Git.  If anything, we hope this moves allows the developer community to grow even larger and faster.  If we need to migrate to a MediaWiki (as contemplated by Ethereum Wiki), or elsewhere, we will let everyone know, but for now, we hope that this can serve as the development home. 
 
 ## Contribution guidelines
 
