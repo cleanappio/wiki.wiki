@@ -13,7 +13,9 @@ CleanApp is a ubiquitous incident reporting process for indoor/outdoor/in-car/on
 
 ## CleanApp Development Goal #1
 
-Our primary goal here is to crowdsource the [CleanApp Yellowpaper](https://github.com/cleanappio/wiki/wiki/Design-Rationale) with a view towards a CleanApp data-security & Cleanapp data-privacy regime that gives end-users maximum freedom of action. This means that users must have the freedom to define their preferred data-sharing regime with respect to submitting, verifying, accessing and distributing CleanApp Reports.  To obtain global network effect gains, we must provide the most rigorous data privacy/security/licensing protections imaginable, on terms that are controlled exclusively by the end-user.
+Our primary goal here is to crowdsource the [CleanApp Yellowpaper](https://github.com/cleanappio/wiki/wiki/Design-Rationale) with a view towards a CleanApp data-security & Cleanapp data-privacy regime that gives end-users maximum freedom of action. This means that users must have the freedom to define their preferred data-sharing regime with respect to submitting, verifying, accessing and distributing CleanApp Reports.  
+
+To obtain global network effect gains, we must provide the most rigorous data privacy, security, and licensing protections imaginable, on terms that are controlled exclusively by the end-user.
 
 ## CleanApp Development Goal #2
 
