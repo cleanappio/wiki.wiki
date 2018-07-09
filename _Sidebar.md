@@ -1,7 +1,7 @@
 **Basics**
-- [Home](https://github.com/cleanappio/wiki/wiki/)
+- [Home](https://cleanapp.io)
 - [CleanApp Whitepaper](https://github.com/cleanappio/wiki/wiki/CleanApp-Whitepaper)
-- [CleanApp Introduction](https://github.com/cleanappio/wiki/wiki/CleanApp-introduction)
+- [CleanApp Introduction](https://github.com/cleanappio/wiki/wiki/CleanApp-Introduction)
 - [CleanApp Analytics](https://github.com/cleanappio/wiki/wiki/CleanAppAnalytics)
 - [CleanApp ResponderAPI](https://github.com/cleanappio/wiki/wiki/CleanAppResponderAPI)
 - [Glossary](https://github.com/cleanappio/wiki/wiki/Glossary)
