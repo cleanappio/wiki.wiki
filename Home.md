@@ -56,13 +56,13 @@ For CleanApp Foundation, our patent rights mean nothing if the world continues g
 We realize that many coders are motivated by the challenge of pulling off the impossible, as much as by the promise of reward. Sometimes, the challenge is the reward.  We welcome keyboard crushers who come to CleanApp for different aims. We're not your boss, and we don't ever want that power vertical.    
 
 Hardcore coders examining CleanApp from a coding standpoint should realize that CleanApp is a very laborious task, but much of that intellectual labor is comprised of integration of existing off-the-shelf solutions. 
-> The key conceptual, intellectual, and reputational reward for helping us launch CleanApp is that CleanApp's success relies on solving the biggest conundrum at the center of mainstream & alt-networking: the ["trustless paradox."](https://medium.com/lab10-collective/the-trustless-fallacy-e9b75e403cd1).  
+> The key conceptual, intellectual, and reputational reward for helping us launch CleanApp is that CleanApp's success relies on solving the biggest conundrum at the center of mainstream & alt-networking: the ["trustless paradox."](https://medium.com/lab10-collective/the-trustless-fallacy-e9b75e403cd1)  
 
 An operational CleanApp requires levels of data security that are so robust that YOU would feel comfortable telling your AmazonVesta robot to "CleanApp the blood in the kitchen," followed by telling Siri to "CleanApp the buried barbeque" you found at the beach, and so on.  Delivering functional network and data-security guarantees for this level of individual comfort with a global data-sharing network is one of the biggest prizes in contemporary networking. Period.  Delivering a service that offers this much functionality, interoperability, and utility will be tantamount to reclaiming user sovereignty and autonomy in cyberspace.      
 
 ## Measures of Success/Failure
 
-In light of the above, CleanApp comes with built-in [quantifiable measures of success & failure](  https://medium.com/@cleanapp/cryptos-killer-app-is-litter-ally-under-our-feet-3-of-5-3e895e7977fd)
+In light of the above, CleanApp comes with built-in [quantifiable measures of success & failure](  https://medium.com/@cleanapp/cryptos-killer-app-is-litter-ally-under-our-feet-3-of-5-3e895e7977fd).
 
 ### CleanApp Success
 If it’s 2021, you’re Paris-based, and you can ask Satoshi (or whatever you call your digital assistant) to zoom into Tiananmen Square to check how many CleanApp Reports were submitted today, to check how dirty it is, to see if anyone’s responded to the loose paver stone you complained about on your last trip to Beijing, then you’re benefiting from “flexibly constituted, predictable, secure, semi-permeable jurisdictional bounds.” At that point, CleanApp is a success because we have given utility to CleanAppers & trash data to researchers. In this future, we're making the world cleaner, one CleanApp Report at a time.
