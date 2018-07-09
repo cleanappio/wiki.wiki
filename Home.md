@@ -2,6 +2,14 @@ This is the community-maintained wiki covering development information on differ
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Contents**
+- [What is CleanApp, Again?](#what-is-cleanapp-again)
+- [CleanApp Development Goal #1](#cleanapp-development-goal-1)
+- [CleanApp Development Goal #1](#cleanapp-development-goal-2)
+- [CleanApp Development Goal #1](#cleanapp-development-goal-3)
+- [How Much Will Core Devs Be Paid](#how-much-will-core-devs-be-paid)
+- [How Much Are Patent Rights Worth?](#how-much-are-the-patent-rights-worth)
+- [I Don't Code For Coin, I Code For Fame)(#i-dont-code-for-coin-i-code-for-fame)
+- [Measures of Success/Failure](#measures-of-successfailure)
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## What is CleanApp, Again?
