@@ -165,7 +165,7 @@ As there is no global trash/hazard reporting-response market as such, this $7 Tr
 
 # Glossary 
 
-A glossary of key CleanApp terms is available [here](#glossary)
+A glossary of key CleanApp terms is available [here](https://github.com/cleanappio/wiki/wiki/Glossary)
 
 # Transactions
 By this point, we have several working definitions of core terms, which themselves give a rough idea of how the system is supposed to work in a globally-scaled embodiment.  We also provide numerous use cases and visualizations at www.cleanapp.io, as well as several use narratives.  
@@ -178,7 +178,62 @@ To better understand the scalability and robustness of CleanApp as a decentraliz
 
 This allows us to heuristically define a CleanApp Report as a chain of unique digital data stamps, each of which is individually valuable.  In other words, by thinking of different parts of various CleanApp processes as discrete transactions, we can identify microeconomic factors that motivate parties at various stages of these transaction chains.  
 
-We can explore the gains of decentralization by unpacking the operation of several representative CleanApp transactions.   
+We can explore the gains of decentralization by unpacking the operation of several representative CleanApp transactions.
+
+## One-Off CleanApp Reporting
+
+A single-iteration/one-off reporting transaction is very easy to conceptualize & process. In a smartphone embodiment, it can mean something as easy as snapping a photo and submitting it to a responsible party for cleanup.  
+
+Figure 4 - a sample one-off CleanApp Report interface, where a casual user can submit a simple condition report with one-button reporting. The key for facilitating reports is ease of execution, with ideal embodiments using pre-programmed smart buttons, digital assistant prompts (“Siri, CleanApp this bridge.”) or higher-order digital assistant interactions (“Alexa, CleanApp the slime on this bridge.”).  The key question here is, what’s being CleanApp-ed? 
+
+Please note in this visualization that the bridge may appear “clean” to one person, but “dirty” to the party generating the CleanApp report.  This is because “cleanliness,” like space-time, is a relative concept.  
+
+Let us assume this is a photo of a bridge in a botanical garden frequented by families.  Because the bridge is in a semi-public space, we can further assume that there will be a range of possible responses to conditions on the bridge.  On one end of the spectrum, there will be experienced CleanApp users who walk past this bridge and may not see objects/conditions that, in their view, call for Reports.  On the other end of the spectrum, there might be users who submit a high-urgency CleanApp Report based on a perceived threat that only they have detected.  
+
+This range of possible responses is only natural, given that there is no objective standard of cleanliness for this bridge that would be known by any responsible party from this photo report, even a human actor who is familiar with the particular bridge in question.  Nonetheless, it is important to note that a good faith CleanApp Report comprised of a single photo of a condition represents the reporter’s belief that the object or condition being reported in the photo would be reasonably identifiable from that single photo.  In other words, merely by generating a CleanApp Report, the Reporter is signaling that the Report contains identifiable actionable data.    
+
+Below is the screenshot again, for ease of reference.  
+
+In this CleanApp Report, is there a clear object or condition that can be acted on?  It depends:  
+
+A.	To some viewers, like third-party analysts or Responder unfamiliar with the bridge in question, there may not be anything of note.  Some viewers may even consider this bridge flawless in aesthetic/cleanliness or design/structural terms.  To them, this report would have little actionable value.  
+
+B.	A machine analyzing this report could detect something else entirely.  We can train our ML algorithms to infer that there is something wrong in the picture merely because we have a credible user submitting a CleanApp Report.  Furthermore, we can reliably train machines to identify problems on this bridge based on a user’s prior history of CleanApp reports.  If a user habitually complains of slippery conditions or hazards, there may be a high probability they are complaining about a slippery condition on this bridge, even without identifying it as such in this CleanApp Report.  
+
+C.	But it must also be borne in mind that individuals familiar with the bridge may have an immediate expert reaction to this otherwise sterile Report, noting, for instance, that the third plank from the bottom, on the right hand side, is rotting, and that several nails & bolts are loose.  
+
+The key insight here is that CleanApp Reporting/Analysis/Responding transactions are deeply contextual.  We’ve all heard the adage that “One person’s trash is another person’s treasure.” We agree with this premise, which is why the CleanApp 2.0 standard is expressly non-normative.  
+
+Just because there exists a CleanApp Report for a given location/condition/object does not mean there is something inherently “bad” in the photo—it simply signals the Reporter’s belief that the scene captured in the Report can and should be improved, in different conceivable ways.  
+
+This means one person’s trash can be another person’s hazard.  That person’s hazard may be ranked “high urgency” by a third person.  Alternatively, that same hazard may be ranked “low priority” by a fourth person.  But whether the photo above is deemed to be actionable and/or not, have high and/or low urgency (by different users and/or ML analytics), the ambiguous/ambivalent Report is valuable in and of itself by serving a valuable cautionary function. 
+
+Subconsciously and/or on a probability-based analytical level, here’s what the single-photo non-textual Report is saying:
+ 
+Dear Consumer of this CleanApp Report: 
+
+Based on our analysis, we don’t know what the Reporter wanted us to CleanApp, but just so you know, the user who submitted the report is a 4.7-star user, so chances are high the report is not vandalism, and there’s probably something the Reporter wanted CleanApp-ed. 
+
+Sincerely,
+
+@CleanApp
+
+How could that ambivalent, textless, single-photo report be remotely useful to anybody?  In terms of just the cautionary function above, it is potentially valuable to anyone who wants to cross that bridge.  It may be especially valuable to individuals/firms that plan to use the bridge for particular purposes, such as photo shoots or video shoots, uses that may place unusual loads on the structure – or uses that have heightened stability or liability concerns.  Moreover, the particular report above may be very useful to the owner/operator of that bridge to know that users have found something to CleanApp on it.  
+
+A supermarket that suddenly gets 17 unique CleanApp Reports in a time span of 30 minutes for a particular location in Aisle 7 gets actionable data just from the submission of the reports even if no human or machine analyst can identify the exact nature or precise location of the object/hazard being complained of.  At a minimum, the store/facility manager can put a warning cone at that location or dispatch an employee to investigate further.
+
+Please note that revenue-positive models already exist whereby responsible parties (like municipalities or stores) pay flat subscription rates or per-report bounties even for this relatively low data level of reporting.  Considering the plurality of property owners in various sectors who face potential premises liability exposure or merely want their properties to be maintained to highest standards of visitor satisfaction (such as in the hospitality sector) – it becomes obvious that there is substantial revenue potential coursing through dynamic global CleanApp database structures.  
+
+From in-home to enterprise-grade to CivicTech/SmartCity applications, a CleanApp system is a veritable gold mine. Literally. Just consider those mangled charger cords you often see laying on the ground, or busted old flip phones or other electronics. Most everyone knows there are small quantities of gold and/or copper and/or other valuable metals in those gadgets.  And from now onwards, we also know that there are millions of potential CleanApp Responders who would pay a small sum for real-time access to that CleanApp Report:
+
+Small sums (x) global user base (x) time = very large recurring revenue stream
+
+With standardized CleanApp tech in enough hands, credible natural language expressions describing a given Starbucks as relatively “dirty” and in need of “CleanApp” suddenly become very useful and actionable – even without imagery data.  Moreover, there are many ways to incentivize the user to add additional inputs of actionable data to a given CleanApp Report.  
+
+Incentive structures to obtain additional data from CleanAppers can include requests that a one-off report be accompanied by a voice command, or text input that labels/tags/describes an object/hazard in a more specific way.  Report-tagging can be gamified, with all CleanApp users automatically assigned to one of, say, two teams, and the two teams compete head to head on the number of CleanApp reports that are “tagged & verified.”  Projects like OpenLitterMap’s @Littercoin offer ETH-based tokens and “experience points” in exchange for providing verification/tagging information. Litterati offers numerical badges for users—which gives progressively higher standing in the large and growing Litterati community.  Alternatively, a photo-only Report can be tagged/processed/analyzed by third-party analysts/machines, yielding CleanApp object/condition data of varying levels of accuracy depending on the quality/parameters of the input image, in context.  
+
+There can be many more ways to incentivize data inputs, but the general parameters and value propositions of this transaction are sufficiently clear. 
+   
 
 
 
