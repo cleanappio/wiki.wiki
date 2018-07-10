@@ -131,6 +131,54 @@ A walk-though observation regarding an illustrative operation of CleanApp market
  
 Further, an open-source standard that incentivizes updating/upgradability with respect to matters like data storage & data security protocols permits evolution of the standard commensurate with general tech improvements in respective spheres.  This has the potential of creating entirely new peer-economy cleanup processes and business models.  
 
+# Market Need/Potential
+
+Adoption of CleanApp facilitates the emergence of myriad “UberTrash” services where micro-economy CleanApp contractors can submit bids for particular CleanApp areas (Z neighborhood) or types/volumes of materials (aluminum).  Right now, those large potential sharing economy gains are not being realized due to a lack of a harmonized conceptual and technological approach to waste/hazards. 
+
+## Objects at Rest Remain at Rest
+
+Lack of interoperability & lack of harmonized standards for trash/hazard reporting result in increasing fragmentation in the CleanTech/CivicTech space. As a result, even in the most hyper-connected “smart cities” in 2018, 
+
+citizens are deprived of useful tech-based solutions to some of their most mundane, but also most annoying, daily micro-nuisances and micro-hazards. This leads to gross underreporting of trash/hazards, resulting in more trash/hazards (since the observed rate of abatement is far lower than the rate of production of trash/hazards). 
+
+Socially and psychologically, this can lead to desensitization to the environmental and health perils posed by seemingly “small-scale” litter. With litterscapes becoming the new normal,  and no data-driven way to tally the actual global toll of littering,  illegal dumping & preventable hazards, we are stuck in a data-deficit/ostrich paradigm. 
+
+We have no idea how much trash is out there, and because we do not have the answers to those questions, we render the questions less urgent than the other questions for which we do have good data feeds.  This is a core global problem CleanApp is working to solve.  Our big questions are these: “how much trash has humanity produced, and is producing; where is this trash going; how can we recycle, reduce, reuse as much of those resources as possible, using all of the new breakthrough tech tools being made available to us; […]?”      
+
+## Objects in Motion Create Transactional Opportunities
+
+Below, we outline a solution to the trash/hazard under-reporting problem using a peer-to-peer distributed timestamp server to generate robust immutable chronological records of CleanApp Reports.  Our solution also facilitates and incentivizes a broad range of transactions between CleanApp Reporters & potential responders to CleanApp Reports.  Our proposal relies on numerous operational open-source data structures and published proof-of-concept/proof-of-work literature.  
+
+We are also mindful that an entire CleanApp ecosystem can also be run as a proprietary closed-source BigTech service (e.g., AmazonCleanApp, GoogleCleanApp, SiriCleanApp), operating on various semi-permeable/hybrid/public-private data governance regimes.  
+
+In our view, BigTech participation is this TrashTech space is both welcome and inevitable, given the billions of dollars in new commodity-trading and services revenues made possible by new CleanApp markets.   
+
+Therefore, in illustrating a particular CleanApp embodiment, at scale, we will draw on existing BigTech product/service offerings to showcase how CleanApp can be incorporated to offer immediate value to end users and firms.  As patent holders whose patent claims cover aspects of the underlying CleanApp processes described here, we express no preference at this time concerning the eventual optimal CleanApp embodiment(s).  
+
+Our research and analysis suggests that the most likely market outcome in the near term (2018-2028) is the emergence of multiple CleanApp services competing in the same marketspace.  
+
+In full disclosure, we are actively lobbying Google & other BigTech firms to adopt the CleanApp standard described herein, including hosting an active public advocacy campaign to nudge Google to activate trash/hazard reporting directly in Android (information available here).  Further, we are preparing a draft international ISO standard in effort to standardize the data privacy protections outlined in this CleanApp Whitepaper and elsewhere.  
+
+Accordingly, in discussing standards, we also take the liberty of suggesting several business/revenue models that will sustain and underwrite the expansion of CleanApp tech.  As a starting point, Hitachi Data Systems predicts that the global BigData/SmartCity market will be worth $7 Trillion by 2021.  
+
+As there is no global trash/hazard reporting-response market as such, this $7 Trillion figure is likely an underestimation.  To find out much this CleanApp Report is really worth, we must create CleanApp marketplaces for such reports:
+
+# Glossary 
+
+A glossary of key CleanApp terms is available [here](#glossary)
+
+# Transactions
+By this point, we have several working definitions of core terms, which themselves give a rough idea of how the system is supposed to work in a globally-scaled embodiment.  We also provide numerous use cases and visualizations at www.cleanapp.io, as well as several use narratives.  
+
+The basic contours of that system are: (1) plural input channels for submitting CleanApp reports, including through Twitter, FB, various trash/hazard reporting apps (e.g., OpenLitterMap), and various augmented reality / wearable OS ecosystems); (2) harmonized data-aggregation and optimization processes, for refining “raw” CleanApp Reports & submitting to previous, putative and/or potential CleanApp Responders; (3) feedback and process-improvement mechanisms, for dynamically improving CleanApp Report collection and distribution processes.  
+
+For most people, the system outlined above evokes a centralized “CleanApp Bureau,” something like a global “Ministry of Trash” that receives, processes, and sends out CleanApp data.  A centralized system is certainly feasible, and has many desirable operational (and revenue-generating!) attributes.  However, a decentralized system has even greater long-term potential.     
+
+To better understand the scalability and robustness of CleanApp as a decentralized process, we can analogize to existing blockchain data structures.  
+
+This allows us to heuristically define a CleanApp Report as a chain of unique digital data stamps, each of which is individually valuable.  In other words, by thinking of different parts of various CleanApp processes as discrete transactions, we can identify microeconomic factors that motivate parties at various stages of these transaction chains.  
+
+We can explore the gains of decentralization by unpacking the operation of several representative CleanApp transactions.   
 
 
 
