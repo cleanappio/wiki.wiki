@@ -22,7 +22,7 @@ CleanApp is a ubiquitous incident reporting process for indoor/outdoor/in-car/on
 * User-customized CleanApp command on enterprise-grade Upskill.io SmartGlasses.
 * "Cortana, CleanApp the dumpsite by the side of the road." 
 * etc.
-
+![](https://cdn-images-1.medium.com/max/1200/1*fpcpoFSZL3vwVzJlzLK40A.png)
 ## CleanApp Development Goal #1
 
 Our primary goal here is to crowdsource the [CleanApp Yellowpaper](https://github.com/cleanappio/wiki/wiki/Design-Rationale) with a view towards a **CleanApp data-security & Cleanapp data-privacy regime that gives end-users maximum freedom of action**. This means that users must have the freedom to define their preferred data-sharing regime with respect to submitting, verifying, accessing and distributing CleanApp Reports.  
