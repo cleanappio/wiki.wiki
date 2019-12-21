@@ -1,5 +1,6 @@
 CleanApp optimizes waste/hazard (1) reporting, (2) analytics, and (3) response processes. 
 
+
 **1) CleanApp Reporting **
 
 The easier it is to generate waste/hazard reports, the more people will do so. The more reports we generate, the better our analytics. The better our analytics, the higher the likelihood of a successful response action.
@@ -22,18 +23,7 @@ Knowing where the waste/hazards are is great; but it's even better to have robus
 
 Taken together, the reporting, analytics, and response processes represent an emerging CleanApp Standard. 
 
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Contents**
-- [What is CleanApp, Again?](#what-is-cleanapp-again)
-- [CleanApp Development Goal #1](#cleanapp-development-goal-1)
-- [CleanApp Development Goal #1](#cleanapp-development-goal-2)
-- [CleanApp Development Goal #1](#cleanapp-development-goal-3)
-- [How Much Will Core Devs Be Paid](#how-much-will-core-devs-be-paid)
-- [How Much Are Patent Rights Worth?](#how-much-are-the-patent-rights-worth)
-- [I Don't Code For Coin, I Code For Fame](#i-dont-code-for-coin-i-code-for-fame)
-- [Measures of Success/Failure](#measures-of-successfailure)
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 ## What is CleanApp, Again?
 
