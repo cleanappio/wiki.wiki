@@ -1,13 +1,25 @@
 CleanApp optimizes waste/hazard (1) reporting, (2) analytics, and (3) response processes. 
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Contents**
+- [What is CleanApp, Again?](#what-is-cleanapp-again)
+- [CleanApp Development Goal #1](#cleanapp-development-goal-1)
+- [CleanApp Development Goal #1](#cleanapp-development-goal-2)
+- [CleanApp Development Goal #1](#cleanapp-development-goal-3)
+- [How Much Will Core Devs Be Paid](#how-much-will-core-devs-be-paid)
+- [How Much Are Patent Rights Worth?](#how-much-are-the-patent-rights-worth)
+- [I Don't Code For Coin, I Code For Fame](#i-dont-code-for-coin-i-code-for-fame)
+- [Measures of Success/Failure](#measures-of-successfailure)
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-**1) CleanApp Reporting **
+## 1) CleanApp Reporting 
 
 The easier it is to generate waste/hazard reports, the more people will do so. The more reports we generate, the better our analytics. The better our analytics, the higher the likelihood of a successful response action.
 
 Right now, the easiest input method is uploading images via mobile apps, but we are actively moving to wearables, voice, and gesture inputs: "Siri, CleanApp this tire!" 
 
-**2) CleanApp Analytics **
+## 2) CleanApp Analytics 
 
 Where are the litter hotspots? What are the most complained-about hazards in location Z? Is the problem still there or has it been solved.  
 
@@ -17,7 +29,7 @@ But high-quality data isn't just a function of good algorithms. It also requires
 
 To access CleanApp Analytics, interested parties pay a small subscription fee, commensurate with their intended use. 
 
-**3) CleanApp Response**
+## 3) CleanApp Response
 
 Knowing where the waste/hazards are is great; but it's even better to have robust processes for dealing with underlying conditions. CleanApp Response processes break down into two general tracks: a) human responders; b) autonomous responder integration (#CleanAppBots/#Trashformers).    
 
