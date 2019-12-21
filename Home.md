@@ -3,6 +3,9 @@ CleanApp optimizes waste/hazard (1) reporting, (2) analytics, and (3) response p
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Contents**
+- [CleanApp Reporting](#cleanapp-reporting)
+- [CleanApp Analytics](#cleanapp-analytics)
+- [CleanApp Response](#cleanapp-response)
 - [What is CleanApp, Again?](#what-is-cleanapp-again)
 - [CleanApp Development Goal #1](#cleanapp-development-goal-1)
 - [CleanApp Development Goal #1](#cleanapp-development-goal-2)
