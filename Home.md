@@ -3,17 +3,9 @@ CleanApp optimizes waste/hazard (1) reporting, (2) analytics, and (3) response p
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Contents**
-- [CleanApp Reporting](#cleanapp-reporting)
-- [CleanApp Analytics](#cleanapp-analytics)
-- [CleanApp Response](#cleanapp-response)
-- [What is CleanApp, Again?](#what-is-cleanapp-again)
-- [CleanApp Development Goal #1](#cleanapp-development-goal-1)
-- [CleanApp Development Goal #1](#cleanapp-development-goal-2)
-- [CleanApp Development Goal #1](#cleanapp-development-goal-3)
-- [How Much Will Core Devs Be Paid](#how-much-will-core-devs-be-paid)
-- [How Much Are Patent Rights Worth?](#how-much-are-the-patent-rights-worth)
-- [I Don't Code For Coin, I Code For Fame](#i-dont-code-for-coin-i-code-for-fame)
-- [Measures of Success/Failure](#measures-of-successfailure)
+- [1. CleanApp Reporting](#cleanapp-reporting)
+- [2. CleanApp Analytics](#cleanapp-analytics)
+- [3. CleanApp Response](#cleanapp-response)
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## 1) CleanApp Reporting 
