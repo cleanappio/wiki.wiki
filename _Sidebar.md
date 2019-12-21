@@ -6,4 +6,3 @@
 - [CleanApp Analytics](https://github.com/cleanappio/wiki/wiki/CleanAppAnalytics)
 - [Glossary](https://github.com/cleanappio/wiki/wiki/Glossary)
 - [FAQs](https://github.com/cleanappio/wiki/wiki/FAQs)
-- [Design Rationale](https://github.com/cleanappio/wiki/wiki/Design-Rationale)
