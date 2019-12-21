@@ -17,10 +17,10 @@ Here's what we know and are working towards:
 2. We can and we must produce **dynamic waste/hazard/pollution maps** (including [provenance](https://youtu.be/fvTZc5hWBNY), material composition, decay rates, etc.); 
 3. Real-time and historical time-series **[waste/hazard data is extremely valuable](https://www.blog.google/products/maps/new-ways-report-driving-incidents-google-maps/)**; 
 4. Waste/hazard/pollution **data is most valuable at fully global scales** (macro-/micro-/meta-scale); 
-5. Improved waste/hazard processes can significantly increase landfill diversion rates & enable landfill mining;  
+5. Improved waste/hazard processes can **significantly increase landfill diversion rates** & enable landfill mining;  
 6. Waste/hazard/pollution data is **sensitive data from a political perspective**, especially when it spotlights gross govt/firm/agency inefficiencies; 
-7. Waste/hazard/pollution data is also liability data; 
-8. To be effective, CleanApp processes must be built to resist state-level attacks, from inception;
+7. Waste/hazard/pollution data is also **liability data**; 
+8. To be effective, CleanApp processes must be built to **withstand state-level attacks, from inception**;
 
 # 2. CleanApp Building Blocks
 
