@@ -1,6 +1,6 @@
 **Basics**
 - [Home](https://cleanapp.io)
-- [CleanApp Whitepaper](https://medium.com/@cleanapp/cleanapp-whitepaper-bounty-5cbdace936d2)
+- [CleanApp Whitepaper](https://cleanapp.io/wp-content/uploads/CleanApp.pdf)
 - [CleanApp Introduction](https://github.com/cleanappio/wiki/wiki/CleanApp-Introduction)
 - [CleanApp Analytics](https://github.com/cleanappio/wiki/wiki/CleanAppAnalytics)
 - [CleanApp ResponderAPI](https://github.com/cleanappio/wiki/wiki/CleanAppResponderAPI)
