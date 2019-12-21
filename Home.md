@@ -20,6 +20,8 @@ CleanApp optimizes waste/hazard (1) reporting, (2) analytics, and (3) response p
 
 The easier it is to generate waste/hazard reports, the more people will do so. The more reports we generate, the better our analytics. The better our analytics, the higher the likelihood of a successful response action.
 
+![](https://miro.medium.com/max/1067/1*ePM8TSBuS5ri5d618MYz5Q.jpeg)
+
 Right now, the easiest input method is uploading images via mobile apps, but we are actively moving to wearables, voice, and gesture inputs: "Siri, CleanApp this tire!" 
 
 ## 2) CleanApp Analytics 
@@ -30,11 +32,15 @@ Waste/hazard data is extremely valuable. Minimizing waste/hazards leads to highe
 
 But high-quality data isn't just a function of good algorithms. It also requires human verification. 
 
+![](https://miro.medium.com/max/1824/1*9vRxgNl5V1gkQ9mEewMTMA.png)
+
 To access CleanApp Analytics, interested parties pay a small subscription fee, commensurate with their intended use. 
 
 ## 3) CleanApp Response
 
-Knowing where the waste/hazards are is great; but it's even better to have robust processes for dealing with underlying conditions. CleanApp Response processes break down into two general tracks: a) human responders; b) autonomous responder integration (#CleanAppBots/#Trashformers).    
+Knowing where the waste/hazards are is great; but it's even better to have robust processes for dealing with underlying conditions. CleanApp Response processes break down into two general tracks: a) human responders; b) autonomous responder integration (#CleanAppBots/#Trashformers).  
+
+![](https://i1.wp.com/cleanapp.io/wp-content/uploads/ca-robovacs.png?w=1200&ssl=1)  
 
 Taken together, the reporting, analytics, and response processes represent an emerging CleanApp Standard. 
 
