@@ -1,4 +1,27 @@
-This is the community-maintained wiki covering development information on different CleanApp peer-to-peer reporting/verification/response platforms envisaged by the CleanApp Foundation, including CleanApp, the generalized DLT for CleanApp reporting and maintenance of the CleanApp Standard, as well as sibling protocols like CleanApp Analytics (data services and analytical reports), and CleanApp DB, a distributed storage platform for CleanApp Reports and CleanApp Report distribution service.
+CleanApp optimizes waste/hazard (1) reporting, (2) analytics, and (3) response processes. 
+
+**1) CleanApp Reporting **
+
+The easier it is to generate waste/hazard reports, the more people will do so. The more reports we generate, the better our analytics. The better our analytics, the higher the likelihood of a successful response action.
+
+Right now, the easiest input method is uploading images via mobile apps, but we are actively moving to wearables, voice, and gesture inputs: "Siri, CleanApp this tire!" 
+
+**2) CleanApp Analytics **
+
+Where are the litter hotspots? What are the most complained-about hazards in location Z? Is the problem still there or has it been solved.  
+
+Waste/hazard data is extremely valuable. Minimizing waste/hazards leads to higher productivity. Everyone is better off from access to near real-time incident reports from high-quality reporters. 
+
+But high-quality data isn't just a function of good algorithms. It also requires human verification. 
+
+To access CleanApp Analytics, interested parties pay a small subscription fee, commensurate with their intended use. 
+
+**3) CleanApp Response**
+
+Knowing where the waste/hazards are is great; but it's even better to have robust processes for dealing with underlying conditions. CleanApp Response processes break down into two general tracks: a) human responders; b) autonomous responder integration (#CleanAppBots/#Trashformers).    
+
+Taken together, the reporting, analytics, and response processes represent an emerging CleanApp Standard. 
+
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Contents**
